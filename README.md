@@ -14,6 +14,16 @@ d'une page au PDF interactif. Chaque projet a son dossier avec :
 > SMARTFORMS → *Utilities → Download* (fichier XML) · SFP → Layout → *Edit → Save As* (XDP),
 > et range-les dans `src/Forms/Smart Forms/` ou `src/Forms/Adobe Forms/` du projet.
 
+## 📘 Cours complet
+
+Avant (ou pendant) les projets, lis le cours théorique détaillé :
+[**docs/Cours-Smartforms-Adobe-Forms.md**](docs/Cours-Smartforms-Adobe-Forms.md) —
+concepts, architecture, transactions, driver pattern (SmartForms *et* Adobe Forms),
+FormCalc/JavaScript, ADS, comparaison, et questions d'entretien.
+
+Pour le **déroulé pratique pas à pas** de la création d'un SmartForm (les 11 étapes,
+de `SMARTFORMS` jusqu'au PDF), voir [**docs/smartform.md**](docs/smartform.md).
+
 ## Environnement requis
 
 Ces technos n'existent **pas** sur BTP ABAP Environment (ton trial RAP). Voir
@@ -65,7 +75,7 @@ formulaires automatiquement dans ce repo.
 |---|---|---|---|
 | 1 | [01-Attestation-Travail](01-Attestation-Travail/) | `ZSF_ATTESTATION` | driver pattern, interface, SO10, styles, SE63 |
 | 2 | [02-Bon-Livraison](02-Bon-Livraison/) | `ZSF_BON_LIVRAISON` (+ variante Adobe) | fenêtres, table, code-barres, OTF→PDF |
-| 3 | [03-Facture-Client](03-Facture-Client/) | `ZSF_FACTURE` | multi-pages, carry forward, sous-totaux, NAST |
+| 3 | [03-Facture-Client](03-Facture-Client/) | `ZSF_FACTURE` | réutilisation de tables (jointure), logo, couleurs — multi-pages/carry forward en complément |
 | 4 | [04-Etiquette-Colis](04-Etiquette-Colis/) | `ZSF_ETIQUETTE` | format papier custom, positionnement précis |
 | 5 | [05-Note-De-Frais](05-Note-De-Frais/) | `ZSF_NOTE_FRAIS` | pont avec ton RAP Expense Manager |
 | 6 | [06-Adobe-Interactif](06-Adobe-Interactif/) | `ZAF_FICHE_INTERVENTION` | PDF remplissable, FormCalc/JS, extraction des données |
